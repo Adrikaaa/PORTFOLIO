@@ -4,272 +4,251 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Adrika Banerjee</title>
-<meta name="description" content="Adrika Banerjee is a computer science student who builds full-stack web apps with React and Node.js, and is moving into AI and data engineering.">
+<meta name="description" content="Adrika Banerjee is a full-stack developer and computer science student in Kolkata, working with React, Node.js and MongoDB.">
 <meta property="og:title" content="Adrika Banerjee, full-stack developer">
 <meta property="og:description" content="Full-stack web apps, open-source contributions and AI projects.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#f47a62">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b1024'/%3E%3Cpath d='M7 25V8l6 5h6l6-5v17z' fill='%23fff0e8'/%3E%3Ccircle cx='12.500' cy='18' r='1.700' fill='%232b1024'/%3E%3Ccircle cx='19.500' cy='18' r='1.700' fill='%232b1024'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111'/%3E%3Cpath d='M7 25V8l6 5h6l6-5v17z' fill='%23fff'/%3E%3Ccircle cx='12.500' cy='18' r='1.700'/%3E%3Ccircle cx='19.500' cy='18' r='1.700'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500&display=swap" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="style.css">
+<script>try { if (localStorage.getItem("mode") === "light") document.documentElement.classList.add("light"); } catch {}</script>
 </head>
 <body>
-<a class="skip" href="#work">Skip to my work</a>
+<a class="skip" href="#experience">Skip to content</a>
 
-<div class="hero" id="top">
-  <header class="nav">
-    <a class="name" href="#top">Adrika Banerjee</a>
-    <nav aria-label="Main">
-      <a href="#work">Work</a>
-      <a href="#open-source">Open source</a>
-      <a href="#writing">Writing</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<nav class="index" aria-label="Sections">
+  <b>Index</b>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#open-source">Open source</a>
+  <a href="#hackathons">Hackathons</a>
+  <a href="#skills">Skills</a>
+  <a href="#education">Education</a>
+  <a href="#blog">Blog</a>
+  <a href="#contact">Contact</a>
+</nav>
 
-  <div class="stage">
-    <div class="intro">
-      <h1>I build full-stack web apps, often at 2 AM.</h1>
-      <p>I'm Adrika, a third-year computer science student in Kolkata and a web developer at SKEPSIS. I work mostly in React, Node.js and MongoDB, and I'm open to on-site, hybrid and remote roles in India.</p>
-      <div class="actions">
-        <a class="btn" href="#work">See my work</a>
-        <a class="btn line" href="Adrika-Banerjee-CV.pdf" target="_blank">Open my CV</a>
-      </div>
-    </div>
-
-    <svg class="scene" viewBox="0 0 760 640" role="img" aria-label="A desk at night: a laptop with code on it, a lamp, a glass of chai and a cream cat in front of a city window. The clock says two.">
+<div class="page">
+<header>
+  <div class="cover">
+    <svg class="scene" viewBox="0 0 1000 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of Adrika's desk: a night-blue wall, a floral curtain, a poster, a laptop, a vase of daisies, a monitor, a mug of chai, and her sandy gold cat being hugged by a red toy robot.">
       <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1024"/><stop offset="1" stop-color="#6d2748"/></linearGradient>
-        <clipPath id="pane"><rect x="150" y="60" width="400" height="400"/></clipPath>
-        <clipPath id="catClip"><path d="M446 540c-14-70 0-130 34-158-10-20-10-44-4-70l30 22c12-4 26-4 38 0l30-22c6 26 6 50-4 70 36 30 48 88 34 158z"/></clipPath>
+        <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="w1"/><stop offset="1" class="w2"/></linearGradient>
+        <radialGradient id="glow"><stop offset="0" stop-color="#cfe8ff" stop-opacity=".5"/><stop offset="1" stop-color="#cfe8ff" stop-opacity="0"/></radialGradient>
+        <clipPath id="cur"><path d="M0 0h168c-10 70 4 130-8 206-30 10-60-4-92 6-26 6-46-2-68 4z"/></clipPath>
+        <clipPath id="post"><rect x="222" y="58" width="92" height="132"/></clipPath>
+        <g id="rose"><path d="M-17 2c-5-12 5-20 13-18 7-7 19-3 20 6 8 5 5 18-4 20-6 8-19 7-22 0-4 0-6-4-7-8z" fill="#e2ad3f"/><path d="M-9 1c0-9 14-12 18-3 3 8-8 14-13 8" fill="none" stroke="#7a4d12" stroke-width="2.500"/><path d="M16 16c10-4 16 2 18 12-10 2-17-2-18-12zM-15 14c-10-2-15 4-16 14 10 1 16-4 16-14z" fill="#9aa05a"/></g>
+        <g id="daisy"><g fill="#fbe9ee"><ellipse cy="-9" rx="4" ry="8"/><ellipse cy="9" rx="4" ry="8"/><ellipse cx="-9" rx="8" ry="4"/><ellipse cx="9" rx="8" ry="4"/><g transform="rotate(45)"><ellipse cy="-9" rx="4" ry="8"/><ellipse cy="9" rx="4" ry="8"/><ellipse cx="-9" rx="8" ry="4"/><ellipse cx="9" rx="8" ry="4"/></g></g><circle r="5" fill="#f2b632"/></g>
       </defs>
 
-      <!-- window -->
-      <rect x="134" y="44" width="432" height="432" rx="6" fill="#ffe3da"/>
-      <g clip-path="url(#pane)">
-        <rect x="150" y="60" width="400" height="400" fill="url(#sky)"/>
-        <circle cx="236" cy="140" r="38" fill="#ffe9a8"/>
-        <circle cx="252" cy="130" r="33" fill="#33132b"/>
-        <g fill="#ffe3da"><circle cx="330" cy="102" r="2.500"/><circle cx="392" cy="150" r="2"/><circle cx="470" cy="96" r="2.500"/><circle cx="518" cy="168" r="2"/><circle cx="306" cy="190" r="2"/><circle cx="180" cy="216" r="2"/></g>
-        <path fill="#8a3a57" d="M150 330h50v-44h58v64h40v-90h62v70h52v-46h70v66h68v110H150z"/>
-        <path fill="#3d1631" d="M150 380h38v-34h66v50h44v-76h56v60h60v-40h52v54h84v66H150z"/>
-        <g class="lit" fill="#ffd84a"><path d="M202 362h10v12h-10zM226 362h10v12h-10zM310 336h10v12h-10zM332 336h10v12h-10zM310 362h10v12h-10zM426 356h10v12h-10zM448 380h10v12h-10zM176 400h10v12h-10zM374 398h10v12h-10zM332 390h10v12h-10z"/></g>
-      </g>
-      <path fill="#ffe3da" d="M344 60h12v400h-12zM150 252h400v12H150z"/>
-      <path fill="#e9b7ab" d="M356 60h4v400h-4zM150 264h400v4H150z"/>
-      <rect x="116" y="462" width="468" height="20" rx="4" fill="#fff0e8"/>
-      <rect x="116" y="476" width="468" height="6" fill="#e9b7ab"/>
+      <rect width="1000" height="340" fill="url(#wall)"/>
 
-      <!-- clock at two -->
-      <circle cx="664" cy="132" r="50" fill="#2b1024"/><circle cx="660" cy="128" r="50" fill="#fff0e8"/>
-      <g stroke="#2b1024" stroke-linecap="round" fill="none"><path stroke-width="4" d="M660 88v6M660 162v6M620 128h6M694 128h6"/><path stroke-width="6" d="M660 128l21-12"/><path stroke-width="4" d="M660 128V98"/></g>
-      <circle cx="660" cy="128" r="4" fill="#2b1024"/>
+      <!-- curtain -->
+      <g clip-path="url(#cur)">
+        <path fill="#8d2444" d="M0 0h170v220H0z"/>
+        <path fill="#64152f" d="M22 0h22c-6 70 6 140-4 220H18c8-80-4-150 4-220zM84 0h16c8 70-6 140 4 220H84c-8-80 6-150 0-220zM146 0h26v220h-30c8-80-2-150 4-220z"/>
+        <path fill="#b23a5c" d="M52 0h12c-6 70 6 150 0 220H50c8-80-4-150 2-220zM118 0h10c6 70-6 150 2 220h-12c-6-80 6-150 0-220z"/>
+        <use href="#rose" x="34" y="46"/><use href="#rose" x="106" y="78"/><use href="#rose" x="40" y="128"/><use href="#rose" x="118" y="164"/><use href="#rose" x="44" y="206"/>
+      </g>
+
+      <!-- poster: a cat watching the sunrise over a city -->
+      <path d="M226 62h92v132h-92z" fill="#000" opacity=".25"/>
+      <g clip-path="url(#post)">
+        <rect x="222" y="58" width="92" height="132" fill="#f0dca0"/>
+        <path fill="#c94b38" d="M268 138l-60-46V58h14zM268 138l-28-90h18zM268 138l10-90h18zM268 138l60-60v30z"/>
+        <path fill="#4f9fc9" d="M222 190v-58h12v-14h14v22h10v-34h6v-10h8v10h6v28h10v-20h14v16h12v60z"/>
+        <path fill="#1f4668" d="M222 190v-24c20-10 30 4 46 4s28-12 46-4v24z"/>
+        <path fill="#111" d="M256 178c-3-18 2-26 6-30l-2-12 7 5h4l7-5-2 12c5 5 8 14 6 30z"/>
+        <g transform="translate(236 176) scale(.7)"><use href="#daisy"/></g><g transform="translate(300 174) scale(.8)"><use href="#daisy"/></g><g transform="translate(284 184) scale(.5)"><use href="#daisy"/></g>
+      </g>
 
       <!-- desk -->
-      <rect x="-3000" y="540" width="7000" height="100" fill="#8f2f3d"/>
-      <rect x="-3000" y="540" width="7000" height="12" fill="#b9474d"/>
-
-      <!-- lamp -->
-      <path class="beam" d="M596 306L520 540h232L690 306z" fill="#ffe27a" opacity=".5"/>
-      <ellipse cx="642" cy="546" rx="62" ry="7" fill="#5f1c30"/>
-      <path d="M590 540c0-14 22-22 50-22s50 8 50 22z" fill="#2b1024"/>
-      <path d="M640 520V320" stroke="#2b1024" stroke-width="10"/>
-      <path d="M612 238h58l30 74H582z" fill="#ffd84a"/>
-      <path d="M650 238h20l30 74h-34z" fill="#e8a92c"/>
-      <path class="bulb" d="M622 312h40c0 14-9 22-20 22s-20-8-20-22z" fill="#fff6d6"/>
-
-      <!-- cat -->
-      <path d="M590 536c44 10 40-46 14-42" fill="none" stroke="#fff0e8" stroke-width="18" stroke-linecap="round"/>
-      <g clip-path="url(#catClip)">
-        <rect x="430" y="300" width="190" height="250" fill="#fff0e8"/>
-        <path d="M560 300h60v250h-54c26-60 18-110-10-150z" fill="#f0cdbf"/>
-        <path d="M470 300h34l10 44-36 26z" fill="#e58a4e"/>
-        <path d="M452 470c20-16 34 4 28 26s-30 20-40 4z" fill="#e58a4e"/>
-      </g>
-      <path d="M482 326l14 11-12 9zM568 326l-14 11 12 9z" fill="#f47a62"/>
-      <g class="eyes-shut" fill="none" stroke="#2b1024" stroke-width="4" stroke-linecap="round"><path d="M497 366q8 8 16 0M537 366q8 8 16 0"/></g>
-      <g class="eyes-open"><circle cx="505" cy="366" r="9" fill="#ffd84a"/><circle cx="545" cy="366" r="9" fill="#ffd84a"/><path d="M503 359h4v14h-4zM543 359h4v14h-4z" fill="#2b1024"/></g>
-      <path d="M520 378h10l-5 6z" fill="#f47a62"/>
-      <path d="M525 384q-6 8-12 3M525 384q6 8 12 3" fill="none" stroke="#2b1024" stroke-width="3" stroke-linecap="round"/>
-      <path d="M510 540v-46M540 540v-46" stroke="#e9b7ab" stroke-width="4" stroke-linecap="round"/>
+      <rect y="272" width="1000" height="68" fill="#17130f"/><rect y="272" width="1000" height="5" fill="#3b3027"/>
+      <path fill="#7c4a2c" d="M300 286c60-12 110 18 180 4s120-10 190 4 110-14 190-2v48H280z" opacity=".55"/>
+      <path fill="#2d5c70" d="M420 312c50-14 90 10 150 0s110-10 170 4v24H400z" opacity=".7"/>
 
       <!-- laptop -->
-      <path d="M170 540h284v12H170z" fill="#5f1c30"/>
-      <rect x="180" y="346" width="262" height="180" rx="10" fill="#d9a89f"/>
-      <rect x="176" y="342" width="262" height="180" rx="10" fill="#fff0e8"/>
-      <rect x="188" y="354" width="238" height="154" rx="3" fill="#2b1024"/>
-      <g stroke-width="8" stroke-linecap="round" fill="none">
-        <path stroke="#f47a62" d="M206 376h38M222 412h52M238 430h30M206 484h22"/>
-        <path stroke="#ffd84a" d="M260 376h64M222 394h30M290 412h80M238 448h56"/>
-        <path stroke="#ffe3da" d="M340 376h22M268 394h92M284 430h66M310 448h34M222 466h40"/>
-        <path class="caret" stroke="#ffe3da" d="M246 484h8"/>
-      </g>
-      <path d="M152 522h310l14 18H138z" fill="#ffe3da"/><path d="M138 540h338l-6 7H144z" fill="#d9a89f"/>
+      <ellipse class="light" cx="440" cy="200" rx="170" ry="120" fill="url(#glow)"/>
+      <path d="M352 134h172l6 116H346z" fill="#2b2e30"/><path d="M360 142h156l5 98H355z" fill="#14305c"/>
+      <path d="M370 158h112l3 66H368z" fill="#0b0b0b"/>
+      <path d="M378 170h44M378 180h66M378 190h30M378 200h52" stroke="#e8e8e8" stroke-width="3" stroke-linecap="round"/><path class="caret" d="M378 211h8" stroke="#e8e8e8" stroke-width="4"/>
+      <path d="M344 250h188l18 32H326z" fill="#4d5453"/><path d="M354 254h168l9 14H346z" fill="#17191a"/><path d="M326 282h224v5H326z" fill="#2b2e30"/><circle cx="438" cy="252" r="3" fill="#ff4d63"/>
 
-      <!-- chai -->
-      <ellipse cx="84" cy="546" rx="44" ry="6" fill="#5f1c30"/>
-      <path d="M52 462h60l-8 80H60z" fill="#ffe3da"/><path d="M55 476h54l-7 60H61z" fill="#c9702f"/><path d="M90 476h19l-7 60H90z" fill="#a5521f"/>
-      <g class="steam" fill="none" stroke="#fff0e8" stroke-width="6" stroke-linecap="round"><path d="M70 446c-10-14 10-20 0-36"/><path d="M94 446c-10-14 10-20 0-36"/></g>
+      <!-- daisies -->
+      <path d="M584 238c-6-20-14-26-18-40M586 238c0-20 2-30 2-48M588 238c6-18 14-24 20-36" stroke="#3f7f34" stroke-width="5" fill="none"/>
+      <path d="M560 222c10-6 20 0 24 14-14 2-22-4-24-14zM612 220c-10-4-18 2-22 16 12 0 20-6 22-16z" fill="#4f9440"/>
+      <use href="#daisy" x="564" y="192"/><use href="#daisy" x="588" y="178"/><use href="#daisy" x="610" y="198"/><use href="#daisy" x="586" y="206"/>
+      <path d="M568 236h36c12 14 10 40-4 46h-28c-14-6-16-32-4-46z" fill="#f4f4f2"/><path d="M596 236h8c12 14 10 40-4 46h-10c12-10 14-32 6-46z" fill="#cfd2d0"/>
+
+      <!-- monitor, showing this page -->
+      <ellipse class="light" cx="748" cy="180" rx="190" ry="130" fill="url(#glow)"/>
+      <path d="M738 246h26l6 32h-38z" fill="#8f9496"/><rect x="706" y="276" width="90" height="6" rx="3" fill="#6d7274"/>
+      <rect x="636" y="100" width="226" height="150" rx="4" fill="#1a1a1a"/><rect x="636" y="238" width="226" height="12" fill="#c5c9ca"/>
+      <rect x="642" y="106" width="214" height="128" fill="#050505"/><rect x="706" y="106" width="86" height="32" fill="#1b3f80"/><rect x="706" y="130" width="86" height="8" fill="#17130f"/>
+      <circle cx="716" cy="150" r="7" fill="#f4f4f2"/><g stroke-linecap="round" stroke-width="3"><path stroke="#fff" d="M730 147h30"/><path stroke="#777" d="M730 154h20M709 168h76M709 176h62M709 184h70M804 146h20M804 156h26M804 166h16"/></g>
+      <rect x="708" y="194" width="26" height="9" rx="2" fill="#fff"/><path d="M740 194h24v9h-24z" fill="#333"/><path d="M708 212h36v18h-36zM750 212h36v18h-36z" fill="#222"/>
+
+      <!-- orange, keyboard, mug -->
+      <circle cx="818" cy="268" r="14" fill="#e08522"/><path d="M828 258a14 14 0 0 1-16 22 16 16 0 0 0 16-22z" fill="#b9620f"/><path d="M816 254h5" stroke="#4d6b22" stroke-width="3"/>
+      <path d="M640 292h180l14 30H626z" fill="#26282a"/><path d="M640 292h180l2 4H638z" fill="#9ca1a3"/>
+      <g stroke="#565a5d" stroke-width="5" stroke-linecap="round" stroke-dasharray=".1 9.500"><path d="M648 302h168M646 309h174M644 316h180"/></g>
+      <g fill="#b9c4c9"><circle cx="648" cy="302" r="3"/><circle cx="657.500" cy="302" r="3"/><circle cx="667" cy="302" r="3"/></g>
+      <g transform="translate(-318 0)"><g class="steam" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"><path d="M582 276c-6-8 6-12 0-20M596 276c-6-8 6-12 0-20"/></g>
+      <path d="M604 296c18-4 18 24-2 22" fill="none" stroke="#f1efe9" stroke-width="6"/><path d="M566 286h42l-3 42h-36z" fill="#f1efe9"/><path d="M596 286h12l-3 42h-12z" fill="#cfcbc1"/><ellipse cx="587" cy="286" rx="21" ry="5" fill="#b97a4a"/>
+      <g fill="#2a211c"><ellipse cx="576" cy="300" rx="3" ry="4.500" transform="rotate(30 576 300)"/><ellipse cx="588" cy="308" rx="3" ry="4.500" transform="rotate(-30 588 308)"/><ellipse cx="577" cy="317" rx="3" ry="4.500" transform="rotate(20 577 317)"/><ellipse cx="596" cy="298" rx="3" ry="4.500"/></g></g>
+
+      <!-- Adrika's cat, hugged by a toy robot -->
+      <path d="M962 274c34 2 30-34 20-62" fill="none" stroke="#c8935a" stroke-width="11" stroke-linecap="round"/><path d="M985 224c0-6-1-9-3-13" fill="none" stroke="#1a1512" stroke-width="11" stroke-linecap="round"/>
+      <path d="M902 280c-6-34 2-64 16-86h32c18 22 26 54 20 86z" fill="#cf9b60"/>
+      <path d="M950 196c18 22 26 52 20 84h-24c12-28 12-58 4-84z" fill="#b57e45"/>
+      <path d="M958 214c8 8 11 20 11 30-8-4-13-14-11-30z" fill="#fff6ea"/>
+      <path d="M920 192h26c4 24 2 46-4 66l-6 22h-14l-4-22c-4-22-4-44 2-66z" fill="#fff6ea"/>
+      <path d="M912 281c0-9 20-9 20 0zM934 281c0-9 20-9 20 0z" fill="#fff6ea"/><path d="M933 280v-26" stroke="#dcc3a4" stroke-width="2.500"/>
+      <path d="M906 166c-8-16-10-32-8-46 12 6 22 16 27 27zM960 166c8-16 10-32 8-46-12 6-22 16-27 27z" fill="#cf9b60"/>
+      <path d="M908 157c-5-10-7-20-6-28 8 5 14 12 17 20zM958 157c5-10 7-20 6-28-8 5-14 12-17 20z" fill="#efb9a4"/>
+      <path d="M933 142c18 0 29 11 29 26 0 17-14 30-29 30s-29-13-29-30c0-15 11-26 29-26z" fill="#d9a86c"/>
+      <path d="M933 142c18 0 29 11 29 26 0 13-8 23-18 28 8-16 6-38-11-54z" fill="#c48f55"/>
+      <path d="M933 158c4 8 6 14 14 20 4 8-4 20-14 20s-18-12-14-20c8-6 10-12 14-20z" fill="#fff6ea"/>
+      <path d="M921 151v7M945 151v7M933 145v8M927 145v6M939 145v6" stroke="#9a5f2c" stroke-width="3" stroke-linecap="round"/>
+      <g class="shut" fill="none" stroke="#2a1b10" stroke-width="2.500" stroke-linecap="round"><path d="M913 170q5 4 10 0M943 170q5 4 10 0"/></g>
+      <g class="open"><path d="M911 170c3-7 11-7 14 1-4 5-11 5-14-1zM955 170c-3-7-11-7-14 1 4 5 11 5 14-1z" fill="#d3d84c" stroke="#2a1b10" stroke-width="1.500"/><ellipse cx="918" cy="170" rx="2" ry="4" fill="#15100b"/><ellipse cx="948" cy="170" rx="2" ry="4" fill="#15100b"/></g>
+      <path d="M929 180h8l-4 4z" fill="#b8695a"/><path d="M933 184q-3 5-7 2M933 184q3 5 7 2" fill="none" stroke="#2a1b10" stroke-width="1.500" stroke-linecap="round"/>
+      <path d="M916 183l-17-3M916 187l-16 3M950 183l17-3M950 187l16 3" stroke="#fff" stroke-opacity=".8" stroke-width="1"/>
+      <!-- robot -->
+      <path d="M884 252v26M896 252v26" stroke="#8f1620" stroke-width="8"/><path d="M878 276h12v5h-12zM891 276h12v5h-12z" fill="#e3b23c"/>
+      <rect x="877" y="214" width="25" height="40" rx="5" fill="#c3202e"/><path d="M895 214h2a5 5 0 0 1 5 5v30a5 5 0 0 1-5 5h-2z" fill="#8f1620"/><circle cx="888" cy="227" r="4.500" fill="#cdf3ff"/>
+      <rect x="878" y="190" width="23" height="21" rx="5" fill="#c3202e"/><rect x="882" y="195" width="16" height="11" rx="3" fill="#e3b23c"/><path d="M885 200h3M892 200h3" stroke="#2a1b10" stroke-width="2.500" stroke-linecap="round"/><path d="M889 190v-7" stroke="#8f1620" stroke-width="2.500"/><circle cx="889" cy="182" r="3" fill="#e3b23c"/>
+      <path d="M896 222c10 8 22 10 34 7" fill="none" stroke="#c3202e" stroke-width="8" stroke-linecap="round"/><circle cx="933" cy="228" r="5.500" fill="#e3b23c"/>
+
+
     </svg>
+    <time class="clock" id="clock" aria-label="Local time in Kolkata">00:00:00</time>
   </div>
-  <button class="lamp" id="lamp" type="button" aria-pressed="true">Turn off the lamp</button>
-</div>
+
+  <div class="who">
+    <img class="avatar" src="images/profile.webp" width="96" height="96" alt="Adrika holding her cat">
+    <div><h1>Adrika Banerjee</h1><p>Kolkata, India</p></div>
+    <button class="mode" id="mode" type="button" aria-label="Switch to light mode">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.400 1.400M17.600 17.600L19 19M5 19l1.400-1.400M17.600 6.400L19 5"/></g><path class="moon" d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</header>
 
 <main>
-  <section class="band leet" id="work">
-    <div class="wrap split">
-      <div>
-        <h2>LeetLevel makes daily DSA practice stick</h2>
-        <p>I kept starting a practice streak and dropping it by Wednesday, so I turned Striver's A2Z sheet into a game. You solve the real problem on LeetCode, keep your streak alive, then rewrite old answers from memory after 2, 7 and 21 days.</p>
-        <p>Bit the cat gives hints but is built never to give the answer. An AI check reads your rewritten code and names an input where it fails.</p>
-        <p class="tech">HTML, CSS, JavaScript, Vercel serverless functions, Cohere API. Built for Larpathon 2026.</p>
-        <div class="actions">
-          <a class="btn sun" href="https://leetlevel.vercel.app">Play LeetLevel</a>
-          <a class="btn line" href="https://github.com/Adrikaaa/Leetlevel">View the code</a>
-        </div>
-      </div>
-      <a class="shot" href="https://leetlevel.vercel.app"><img src="images/leetlevel.webp" width="1200" height="900" alt="LeetLevel home screen: a pixel-art student at a desk, today's four questions, and the roadmap of topics"></a>
-    </div>
+  <section class="intro">
+    <p>Full-stack developer and computer science student. I build web apps with React, Node.js and MongoDB, and I'm learning AI and data engineering.</p>
+    <ul>
+      <li>In my third year at <b>Sister Nivedita University</b>, and web developer for the college committee <b>SKEPSIS</b>.</li>
+      <li>Built <b>LeetLevel</b>, a game that keeps daily DSA practice going, for Larpathon 2026.</li>
+      <li>Two pull requests merged into <b>open-agent</b>, an open-source AI chat app.</li>
+      <li><b>Open to work</b> in India: on-site, hybrid or remote.</li>
+    </ul>
+    <p class="chips"><a class="chip main" href="#projects">See my projects</a><a class="chip" href="contact.html"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Send an email</a></p>
+    <p class="dim">Here are my <b>socials</b></p>
+    <p class="chips">
+      <a class="chip" href="https://github.com/Adrikaaa"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/github.svg" alt="" width="16" height="16">GitHub</a>
+      <a class="chip" href="https://x.com/adrika019"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/x.svg" alt="" width="16" height="16">Twitter</a>
+      <a class="chip" href="https://www.linkedin.com/in/adrikaabanerjee/"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/linkedin.svg" alt="" width="16" height="16">LinkedIn</a>
+      <a class="chip" href="https://leetcode.com/u/Adrikaa/"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/leetcode.svg" alt="" width="16" height="16">LeetCode</a>
+      <a class="chip" href="https://medium.com/@adrikabanerje019"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/medium.svg" alt="" width="16" height="16">Medium</a>
+    </p>
   </section>
 
-  <section class="band">
-    <div class="wrap">
-      <h2>More projects</h2>
-      <div class="cards">
-        <article>
-          <a class="shot" href="https://fvai-one.vercel.app"><img loading="lazy" src="images/verifai.webp" width="880" height="385" alt="VerifAI landing page with the line: AI can fake anything. We help you see the truth."></a>
-          <h3>VerifAI</h3>
-          <p>A platform that checks videos for deepfakes and AI-generated content. It was a team project for the Diversion 2026 hackathon. I built the dashboard, the scan and extension API routes, and the Chrome extension that scans videos in the browser.</p>
-          <p class="tech">Next.js, TypeScript, Python, Flask, MongoDB</p>
-          <p class="links"><a href="https://fvai-one.vercel.app">Live site</a><a href="https://github.com/Adrikaaa/verifai">Code</a></p>
-        </article>
-        <article>
-          <a class="shot" href="https://project-management-lyart-ten-69.vercel.app"><img loading="lazy" src="images/project-camp.webp" width="1200" height="525" alt="Project Camp landing page: Your all-in-one collaborative project management hub"></a>
-          <h3>Project Camp</h3>
-          <p>A project management app where teams create projects, assign members, and track tasks and notes. Logins use JWTs in HTTP-only cookies, with hashed passwords and protected routes.</p>
-          <p class="tech">React, Node.js, Express, MongoDB, Tailwind CSS</p>
-          <p class="links"><a href="https://project-management-lyart-ten-69.vercel.app">Live site</a><a href="https://github.com/Adrikaaa/PROJECT-MANAGEMENT-WEB-APP">Code</a></p>
-        </article>
-        <article>
-          <a class="shot" href="https://prep-tracker-eta-peach.vercel.app"><img loading="lazy" src="images/preptrack.webp" width="1200" height="750" alt="PrepTrack dashboard with overall progress, category cards and a question list"></a>
-          <h3>PrepTrack</h3>
-          <p>One place to log interview questions and see what's finished, what's pending and which area is falling behind. It has a weekly goal and JSON export, and needs no account.</p>
-          <p class="tech">React, Vite, Tailwind CSS, LocalStorage</p>
-          <p class="links"><a href="https://prep-tracker-eta-peach.vercel.app">Live site</a><a href="https://github.com/Adrikaaa/PraticeTracker">Code</a></p>
-        </article>
-        <article>
-          <a class="shot" href="https://taskboard-gray-pi.vercel.app"><img loading="lazy" src="images/kanban.webp" width="1200" height="750" alt="Kanban board with sample tasks in To Do, In Progress and Completed columns"></a>
-          <h3>Kanban Task Board</h3>
-          <p>A Jira-style board with drag and drop, search, filters and keyboard shortcuts. On phones the columns swipe and dialogs open as bottom sheets. Open tabs stay in sync.</p>
-          <p class="tech">React 19, Vite, Tailwind CSS v4</p>
-          <p class="links"><a href="https://taskboard-gray-pi.vercel.app">Live site</a><a href="https://github.com/Adrikaaa/Kanban-Task-Board">Code</a></p>
-        </article>
-      </div>
-
-      <ul class="rows">
-        <li><a href="https://github.com/Adrikaaa/Gather"><b>Gather</b><span>Real-time group chat for signed-in users</span><i>Socket.IO, React, Express</i></a></li>
-        <li><a href="https://github.com/Adrikaaa/SubHub"><b>SubHub</b><span>Subscription smart contract, my first Web3 project, from a Hack4Bengal workshop</span><i>Solidity, JavaScript</i></a></li>
-        <li><a href="https://github.com/Adrikaaa/EmployeeManagemen"><b>Employee Management</b><span>Create, edit and delete employee records (group project)</span><i>Java Servlets, JSP, Oracle</i></a></li>
-        <li><a href="https://github.com/Adrikaaa/mnist-digit-classification"><b>MNIST Digits</b><span>Neural network that reads handwritten digits</span><i>TensorFlow, Keras</i></a></li>
-      </ul>
-    </div>
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="row"><span class="tile">S</span><div><h3>SKEPSIS <em>College committee</em></h3><p>Web Developer</p></div></div>
   </section>
 
-  <section class="band pink" id="open-source">
-    <div class="wrap">
-      <h2>Open-source contributions</h2>
-      <p class="lead">I contribute to <a href="https://github.com/ankurdotio/open-agent">open-agent</a>, an AI chat app, on both the client and the server.</p>
-      <ul class="prs">
-        <li><a href="https://github.com/ankurdotio/open-agent/pull/184">
-          <em class="merged">Merged</em><h3>Hugging Face model search</h3>
-          <p>A new tool that lets the assistant find the most downloaded models by name or task. Covered by six unit tests.</p></a></li>
-        <li><a href="https://github.com/ankurdotio/open-agent/pull/121">
-          <em class="merged">Merged</em><h3>Sidebar order fix</h3>
-          <p>A chat now moves to the top as soon as a reply finishes, without a page refresh.</p></a></li>
-        <li><a href="https://github.com/ankurdotio/open-agent/pull/272">
-          <em id="pr272">Open</em><h3>Custom instructions</h3>
-          <p>Users describe themselves and how they want replies written, and every answer follows it. Spans 19 files.</p></a></li>
-      </ul>
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+      <article class="wide">
+        <a class="shot" href="https://leetlevel.vercel.app"><img src="images/leetlevel.webp" width="1200" height="900" alt="LeetLevel home screen with a pixel-art desk, today's questions and a roadmap"></a>
+        <h3>LeetLevel <span class="live">Live</span></h3>
+        <p>I kept dropping my practice streak by Wednesday, so I turned Striver's A2Z sheet into a game. Solve the real problem on LeetCode, keep the streak alive, then rewrite old answers from memory after 2, 7 and 21 days. Bit the cat gives hints, never the answer.</p>
+        <p class="foot"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/html5.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/css3.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/javascript.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/vercel.svg" alt="" width="16" height="16"><a href="https://github.com/Adrikaaa/Leetlevel">Code</a><a href="https://leetlevel.vercel.app">View project</a></p>
+      </article>
+      <article>
+        <a class="shot" href="https://fvai-one.vercel.app"><img loading="lazy" src="images/verifai.webp" width="655" height="409" alt="VerifAI landing page"></a>
+        <h3>VerifAI <span class="live">Live</span></h3>
+        <p>Checks videos for deepfakes and AI-generated content. A team project for the Diversion 2026 hackathon: I built the dashboard, the scan and extension API routes, and the Chrome extension.</p>
+        <p class="foot"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/nextdotjs.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/typescript.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/python.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/flask.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/mongodb.svg" alt="" width="16" height="16"><a href="https://github.com/Adrikaaa/verifai">Code</a><a href="https://fvai-one.vercel.app">View</a></p>
+      </article>
+      <article>
+        <a class="shot" href="https://project-management-lyart-ten-69.vercel.app"><img loading="lazy" src="images/project-camp.webp" width="1200" height="750" alt="Project Camp landing page"></a>
+        <h3>Project Camp <span class="live">Live</span></h3>
+        <p>Teams create projects, assign members, and track tasks and notes. Logins use JWTs in HTTP-only cookies, with hashed passwords and protected routes.</p>
+        <p class="foot"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/react.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/nodedotjs.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/express.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/mongodb.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/tailwindcss.svg" alt="" width="16" height="16"><a href="https://github.com/Adrikaaa/PROJECT-MANAGEMENT-WEB-APP">Code</a><a href="https://project-management-lyart-ten-69.vercel.app">View</a></p>
+      </article>
+      <article>
+        <a class="shot" href="https://prep-tracker-eta-peach.vercel.app"><img loading="lazy" src="images/preptrack.webp" width="1200" height="750" alt="PrepTrack dashboard"></a>
+        <h3>PrepTrack <span class="live">Live</span></h3>
+        <p>One place to log interview questions and see what's finished, what's pending and which area is falling behind. Weekly goal, JSON export, no account.</p>
+        <p class="foot"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/react.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/vite.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/tailwindcss.svg" alt="" width="16" height="16"><a href="https://github.com/Adrikaaa/PraticeTracker">Code</a><a href="https://prep-tracker-eta-peach.vercel.app">View</a></p>
+      </article>
+      <article>
+        <a class="shot" href="https://taskboard-gray-pi.vercel.app"><img loading="lazy" src="images/kanban.webp" width="1200" height="750" alt="Kanban board with sample tasks"></a>
+        <h3>Kanban Board <span class="live">Live</span></h3>
+        <p>A Jira-style board with drag and drop, search, filters and keyboard shortcuts. On phones the columns swipe, and open tabs stay in sync.</p>
+        <p class="foot"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/react.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/vite.svg" alt="" width="16" height="16"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/tailwindcss.svg" alt="" width="16" height="16"><a href="https://github.com/Adrikaaa/Kanban-Task-Board">Code</a><a href="https://taskboard-gray-pi.vercel.app">View</a></p>
+      </article>
     </div>
+    <h3 class="sub">More</h3>
+    <a class="row" href="https://github.com/Adrikaaa/Gather"><span class="tile"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/socketdotio.svg" alt="" width="16" height="16"></span><div><h3>Gather</h3><p>Real-time group chat for signed-in users</p></div></a>
+    <a class="row" href="https://github.com/Adrikaaa/SubHub"><span class="tile"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/solidity.svg" alt="" width="16" height="16"></span><div><h3>SubHub</h3><p>Subscription smart contract, my first Web3 project</p></div></a>
+    <a class="row" href="https://github.com/Adrikaaa/mnist-digit-classification"><span class="tile"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/tensorflow.svg" alt="" width="16" height="16"></span><div><h3>MNIST Digits</h3><p>Neural network that reads handwritten digits</p></div></a>
+    <div class="row"><span class="tile"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openjdk.svg" alt="" width="16" height="16"></span><div><h3>Employee Management</h3><p>Java Servlets, JSP and Oracle, a group project</p></div></div>
   </section>
 
-  <section class="band" id="writing">
-    <div class="wrap split">
-      <div>
-        <h2>I wrote about how websites keep you logged in</h2>
-        <p>"From Cookies to Chaos: The 15-Year Evolution of Staying Logged In" is my first technical article. It goes from session cookies to JWTs to access and refresh tokens, and what happens behind the scenes in each.</p>
-        <p>I also built the last step as a small demo, so you can read the code next to the article.</p>
-        <div class="actions">
-          <a class="btn" href="https://medium.com/@adrikabanerje019/from-cookies-to-chaos-the-15-year-evolution-of-staying-logged-in-0addfde9554c">Read it on Medium</a>
-          <a class="btn line" href="https://github.com/Adrikaaa/ACCESS-REFRESH-TOKEN-IMPLEMENTATION">View the demo code</a>
-        </div>
-      </div>
-      <figure class="tokens">
-        <div class="tok"><b>Access token</b><span>20 minutes</span><div class="bar"><i class="short"></i></div><p>Sent with every request, so it expires quickly.</p></div>
-        <div class="tok"><b>Refresh token</b><span>7 days</span><div class="bar"><i></i></div><p>Kept in an HTTP-only cookie. Quietly gets a new access token.</p></div>
-        <figcaption>Token lifetimes in my demo. The access token's bar is widened so you can see it.</figcaption>
-      </figure>
-    </div>
+  <section id="open-source">
+    <h2>Open source</h2>
+    <p>Contributions to <a href="https://github.com/ankurdotio/open-agent">open-agent</a>, on both the client and the server.</p>
+    <a class="row" href="https://github.com/ankurdotio/open-agent/pull/184"><span class="tile"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/github.svg" alt="" width="16" height="16"></span><div><h3>Hugging Face model search <em>Merged</em></h3><p>Lets the assistant find the most downloaded models by name or task. Six unit tests.</p></div></a>
+    <a class="row" href="https://github.com/ankurdotio/open-agent/pull/121"><span class="tile"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/github.svg" alt="" width="16" height="16"></span><div><h3>Sidebar order fix <em>Merged</em></h3><p>A chat moves to the top as soon as a reply finishes, without a refresh.</p></div></a>
+    <a class="row" href="https://github.com/ankurdotio/open-agent/pull/272"><span class="tile"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/github.svg" alt="" width="16" height="16"></span><div><h3>Custom instructions <em id="pr272">Open</em></h3><p>Users say how they want replies written, and every answer follows it. Spans 19 files.</p></div></a>
   </section>
 
-  <section class="band pink" id="about">
-    <div class="wrap split top">
-      <div>
-        <h2>About me</h2>
-        <blockquote>I used to hate programming. Now I get annoyed when I can't solve the problem.</blockquote>
-        <p>I'm in the third year of a bachelor's degree in computer science at Sister Nivedita University, preparing for placements. Right now I'm learning data science and data engineering, and getting better at data structures and algorithms.</p>
-        <p>I learned full-stack development through Hitesh Choudhary's web development course on Udemy, then by building and shipping the projects on this page.</p>
-      </div>
-      <dl>
-        <div><dt>Languages</dt><dd>JavaScript, TypeScript, Python, Java, C++</dd></div>
-        <div><dt>Frontend</dt><dd>React, Next.js, Tailwind CSS, HTML, CSS</dd></div>
-        <div><dt>Backend</dt><dd>Node.js, Express, Flask, REST APIs, JWT auth</dd></div>
-        <div><dt>Databases</dt><dd>MongoDB, MySQL, Oracle</dd></div>
-        <div><dt>AI and data</dt><dd>LLMs, RAG, prompt engineering, TensorFlow, scikit-learn, Pandas, NumPy</dd></div>
-        <div><dt>Tools</dt><dd>Git, GitHub, Postman, Jupyter, VS Code</dd></div>
-        <div><dt>Web3</dt><dd>Solidity, Ethereum smart contracts</dd></div>
-      </dl>
-    </div>
-    <div class="wrap record">
-      <div>
-        <h3>Experience</h3>
-        <ul><li><b>Web Developer</b>SKEPSIS</li></ul>
-      </div>
-      <div>
-        <h3>Hackathons</h3>
-        <ul>
-          <li><b>Finalist, HACK&lt;N&gt;PITCH</b>E-Cell, Jadavpur University, November 2025</li>
-          <li><b>Finalist, Level Supermind Hackathon</b>Level SuperMind, January 2025</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Certificates</h3>
-        <ul>
-          <li><b>MERN Stack Bootcamp</b>GeeksforGeeks, January 2026</li>
-          <li><b>Project Dev Rush</b>SKEPSIS, January 2025</li>
-        </ul>
-      </div>
-    </div>
+  <section id="hackathons">
+    <h2>Hackathons</h2>
+    <div class="row"><span class="tile">H</span><div><h3>HACK&lt;N&gt;PITCH 2025 <em>Finalist</em></h3><p>E-Cell, Jadavpur University, November 2025</p></div></div>
+    <div class="row"><span class="tile">L</span><div><h3>Level Supermind Hackathon <em>Finalist</em></h3><p>Level SuperMind, January 2025</p></div></div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl>
+      <dt>Languages</dt><dd><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/javascript.svg" alt="" width="16" height="16">JavaScript</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/typescript.svg" alt="" width="16" height="16">TypeScript</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/python.svg" alt="" width="16" height="16">Python</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openjdk.svg" alt="" width="16" height="16">Java</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/cplusplus.svg" alt="" width="16" height="16">C++</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/solidity.svg" alt="" width="16" height="16">Solidity</span></dd>
+      <dt>Frontend</dt><dd><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/react.svg" alt="" width="16" height="16">React</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/nextdotjs.svg" alt="" width="16" height="16">Next.js</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/tailwindcss.svg" alt="" width="16" height="16">Tailwind CSS</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/html5.svg" alt="" width="16" height="16">HTML</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/css3.svg" alt="" width="16" height="16">CSS</span></dd>
+      <dt>Backend</dt><dd><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/nodedotjs.svg" alt="" width="16" height="16">Node.js</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/express.svg" alt="" width="16" height="16">Express</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/flask.svg" alt="" width="16" height="16">Flask</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/socketdotio.svg" alt="" width="16" height="16">Socket.IO</span><span>REST APIs</span><span>JWT auth</span></dd>
+      <dt>Databases</dt><dd><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/mongodb.svg" alt="" width="16" height="16">MongoDB</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/mysql.svg" alt="" width="16" height="16">MySQL</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/oracle.svg" alt="" width="16" height="16">Oracle</span></dd>
+      <dt>AI and data</dt><dd><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/tensorflow.svg" alt="" width="16" height="16">TensorFlow</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/scikitlearn.svg" alt="" width="16" height="16">scikit-learn</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/pandas.svg" alt="" width="16" height="16">Pandas</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/numpy.svg" alt="" width="16" height="16">NumPy</span><span>LLMs</span><span>RAG</span><span>Prompt engineering</span></dd>
+      <dt>Tools</dt><dd><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/git.svg" alt="" width="16" height="16">Git</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/github.svg" alt="" width="16" height="16">GitHub</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/postman.svg" alt="" width="16" height="16">Postman</span><span><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/jupyter.svg" alt="" width="16" height="16">Jupyter</span></dd>
+    </dl>
+  </section>
+
+  <section id="education">
+    <h2>Education and certificates</h2>
+    <div class="row"><span class="tile">SN</span><div><h3>Sister Nivedita University</h3><p>Bachelor's degree in computer science, third year</p></div></div>
+    <div class="row"><span class="tile"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/geeksforgeeks.svg" alt="" width="16" height="16"></span><div><h3>MERN Stack Bootcamp</h3><p>GeeksforGeeks, January 2026</p></div></div>
+    <div class="row"><span class="tile">S</span><div><h3>Project Dev Rush</h3><p>SKEPSIS, January 2025</p></div></div>
+    <div class="row"><span class="tile"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/udemy.svg" alt="" width="16" height="16"></span><div><h3>Full-stack web development</h3><p>Course by Hitesh Choudhary on Udemy</p></div></div>
+  </section>
+
+  <section id="blog">
+    <h2>Blog</h2>
+    <a class="row" href="https://medium.com/@adrikabanerje019/from-cookies-to-chaos-the-15-year-evolution-of-staying-logged-in-0addfde9554c"><span class="tile"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/medium.svg" alt="" width="16" height="16"></span><div><h3>From Cookies to Chaos: The 15-Year Evolution of Staying Logged In</h3><p>Session cookies, JWTs, then access and refresh tokens. September 2026</p></div></a>
+    <a class="row" href="https://github.com/Adrikaaa/ACCESS-REFRESH-TOKEN-IMPLEMENTATION"><span class="tile"><img class="i" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/github.svg" alt="" width="16" height="16"></span><div><h3>The demo behind the article</h3><p>Access and refresh tokens in Node.js and React</p></div></a>
   </section>
 </main>
 
-<footer class="band end" id="contact">
-  <div class="wrap">
-    <h2>Have a role or a project in mind?</h2>
-    <a class="mail" href="mailto:adrikabanerje019@gmail.com">adrikabanerje019@gmail.com</a>
-    <nav aria-label="Profiles">
-      <a href="https://github.com/Adrikaaa">GitHub</a>
-      <a href="https://www.linkedin.com/in/adrikaabanerjee/">LinkedIn</a>
-      <a href="https://x.com/adrika019">X</a>
-      <a href="https://leetcode.com/u/Adrikaa/">LeetCode</a>
-      <a href="https://medium.com/@adrikabanerje019">Medium</a>
-      <a href="Adrika-Banerjee-CV.pdf" target="_blank">CV (PDF)</a>
-    </nav>
-  </div>
+<footer id="contact">
+  <blockquote>I used to hate programming. Now I get annoyed when I can't solve the problem.</blockquote>
+  <p>Have a role or a project in mind? <a href="mailto:adrikabanerje019@gmail.com">adrikabanerje019@gmail.com</a></p>
 </footer>
+</div>
 <script src="script.js"></script>
+<script src="motes.js"></script>
 </body>
 </html>
